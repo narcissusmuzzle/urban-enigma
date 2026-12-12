@@ -1,0 +1,12 @@
+{
+  "name": "ration-watch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ration для Amazfit Bip Max (Zepp OS): девять кнопок еды и шкала калорий, связь с приложением Ration на телефоне",
+  "scripts": {
+    "build": "zeus build"
+  },
+  "dependencies": {
+    "@zeppos/zml": "^0.0.39"
+  }
+}
